@@ -1,0 +1,16 @@
+-------------------------------------------------------------------------------
+Test set: trabalho.final.AppTest
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.040 s <<< FAILURE! -- in trabalho.final.AppTest
+trabalho.final.AppTest.shouldAnswerWithTrue -- Time elapsed: 0.006 s <<< ERROR!
+java.lang.Error: 
+Unresolved compilation problem: 
+	The declared package "" does not match the expected package "trabalho.final"
+
+	at trabalho.final.AppTest.<init>(AppTest.java:1)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:483)
+	at java.base/java.util.Optional.orElseGet(Optional.java:364)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
