@@ -235,4 +235,23 @@ public class GerenciadorLancamentosTest {
                 new BigDecimal("3000.00"), null)
         );
     }
+    @Test
+    public void testarDesempateExtratoPorId() {
+        LocalDate data = LocalDate.of(2026, 11, 28);
+
+        gerenciador.gerarReceita(data, "Receita 1",
+            new BigDecimal("100.00"), CategoriaReceita.SALARIO);
+
+        gerenciador.gerarReceita(data, "Receita 2",
+            new BigDecimal("100.00"), CategoriaReceita.FERIAS);
+
+        gerenciador.gerarReceita(data, "Receita 3",
+            new BigDecimal("100.00"), CategoriaReceita.OUTRAS_RECEITAS);
+
+        ArrayList<Lancamento> extrato = gerenciador.gerarExtrato();
+
+        assertEquals(1, extrato.get(0).getId());
+        assertEquals(2, extrato.get(1).getId());
+        assertEquals(3, extrato.get(2).getId());
+    }
 }
